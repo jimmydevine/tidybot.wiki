@@ -28,10 +28,17 @@ Robot
   * Pump
 * Aerial
   * Frame
-  * Rotots
+  * Rotors
     * Props
     * Motors
     * Speed controllers
+* Squeegee
+* Duster
 Dock
 * Frame
 * Charger
+  * AC to DC converter
+* Trash
+* Vacuum
+* Mop
+* Aerial
