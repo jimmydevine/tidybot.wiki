@@ -6,3 +6,4 @@ weight 186g
 
 voltage 6-12vdc
 
+dimensions 97mm x 95mm x 33mm
