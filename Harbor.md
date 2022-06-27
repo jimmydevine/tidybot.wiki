@@ -1,5 +1,5 @@
 Harbor Details
 
-[Frame](https://github.com/jimmydevine/tidybot/wiki/Dock-Frame)
+[Frame](https://github.com/jimmydevine/tidybot/wiki/Harbor-Frame)
 
-Docks
+[Socks](https://github.com/jimmydevine/tidybot/wiki/Harbor-Docks)
