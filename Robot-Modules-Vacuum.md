@@ -1,4 +1,4 @@
-Frame
+[Frame](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Frame)
 
 [Fan](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Details-Fan)
 
