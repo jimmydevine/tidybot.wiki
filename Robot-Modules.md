@@ -2,9 +2,9 @@ Robot modules details
 
 [Vacuum](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum)
 
-Mop
+[Mop](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Mop)
 
-Serial
+Aerial
 
 Duster
 
