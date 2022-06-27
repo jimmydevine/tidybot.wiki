@@ -6,6 +6,6 @@ Robot modules details
 
 [Aerial](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Aerial)
 
-Duster
+[Duster](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Duster)
 
 Squeegee
