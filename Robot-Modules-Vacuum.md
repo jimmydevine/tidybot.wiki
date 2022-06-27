@@ -1,1 +1,1 @@
-Robot Modules Vacuum Details
+[Fan](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Details-Fan)
