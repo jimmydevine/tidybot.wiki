@@ -4,6 +4,6 @@ This repository is dedicated to building a modular cleaning robot, complete with
 
 The robot is meant to be an autonomous, modular system.  The robot base includes a controller, standard mobility hardware and sensors.  Modules extend the robot to perform specific tasks and add additional mobility.
 
-[Dock](https://github.com/jimmydevine/tidybot/wiki/Dock)
+[Harbor](https://github.com/jimmydevine/tidybot/wiki/Harbor)
 
-The docking station is home base for the robot to re-charge, refit modules and empty spent cleaning supplies.
+The harbor is a set of docks for the robot to re-charge, refit modules and empty spent cleaning supplies.
