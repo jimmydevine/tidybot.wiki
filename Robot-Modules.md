@@ -1,6 +1,6 @@
 Robot modules details
 
-Vacuum
+[Vacuum](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum)
 
 Mop
 
