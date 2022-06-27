@@ -2,4 +2,4 @@ Robot details
 
 [Robot Base](https://github.com/jimmydevine/tidybot/wiki/Robot-Base)
 
-Modules
+[Robot Modules](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules)
