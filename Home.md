@@ -2,6 +2,6 @@ This repository is dedicated to building a modular cleaning robot, complete with
 
 [Robot](https://github.com/jimmydevine/tidybot/wiki/Robot)
 
-Dock
+[Dock](https://github.com/jimmydevine/tidybot/wiki/Dock)
 
 
