@@ -1,4 +1,4 @@
-Dock
+**Dock**
 * Frame
 * Charger
   * AC to DC converter
@@ -7,7 +7,7 @@ Dock
 * Mop
 * Aerial
 
-Robot
+**Robot**
 * Base
   * Frame
   * Battery
