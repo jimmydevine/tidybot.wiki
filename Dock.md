@@ -2,6 +2,6 @@ Dock Details
 
 [Frame](https://github.com/jimmydevine/tidybot/wiki/Dock-Frame)
 
-Charger
+[Charger](https://github.com/jimmydevine/tidybot/wiki/Dock-Charger)
 
 Module Specific Docks
