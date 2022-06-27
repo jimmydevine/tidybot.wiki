@@ -1,6 +1,6 @@
 Harbor Dock details
 
-Charging
+[Charging](https://github.com/jimmydevine/tidybot/wiki/Harbor-Docks-Charging)
 
 Disposal
 
