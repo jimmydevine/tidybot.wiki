@@ -6,6 +6,7 @@ Robot
   * LiDAR
   * PWM module
 * Bumper
+  * Frame
   * Cameras
   * Camera module
   * Cliff sensors
