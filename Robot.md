@@ -1,1 +1,5 @@
 Robot details
+
+Base
+
+Modules
