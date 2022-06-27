@@ -6,6 +6,6 @@ Robot Base Sensors details
 
 [Bump](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors-Bump)
 
-Vision
+[Vision](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors-Vision)
 
 
