@@ -1,0 +1,1 @@
+Dock Frame Details
