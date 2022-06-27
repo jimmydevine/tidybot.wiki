@@ -4,7 +4,7 @@ Robot base details
 
 [Sensors](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors)
 
-Mobility
+[Mobility](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Mobility)
 
 Battery
 
