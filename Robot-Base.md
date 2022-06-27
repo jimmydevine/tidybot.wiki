@@ -1,8 +1,8 @@
 Robot base details
 
-[Robot Base Logic Controller](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Logic-Controller)
+[Logic Controller](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Logic-Controller)
 
-Sensors
+[Sensors](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors)
 
 Mobility
 
