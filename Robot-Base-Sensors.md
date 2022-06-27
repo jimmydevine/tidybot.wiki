@@ -4,7 +4,7 @@ Robot Base Sensors details
 
 [Cliff](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors-Cliff)
 
-Bump
+[Bump](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors-Bump)
 
 Vision
 
