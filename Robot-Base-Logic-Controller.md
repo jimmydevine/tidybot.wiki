@@ -1,1 +1,1 @@
-Robot Base Logic Controller details
+Using a [Raspberry Pi Zero v2](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) as it is small form factor, powerful enough to handle machine learning cases and extendable enough to integrate other necessary hardware.  Using a [DollaTek 16-Channel 12-bit PWM Servo Motor Driver I2C Module Board](https://www.amazon.com/gp/product/B07DK6YD6Y) for extended PWM function.
