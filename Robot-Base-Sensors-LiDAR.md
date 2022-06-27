@@ -1,1 +1,1 @@
-Robot Base Sensors LiDAR Details
+[Slamtec RPLidar A1](https://www.adafruit.com/product/4010)
