@@ -1,6 +1,6 @@
 Robot base details
 
-Logic Controller
+[Robot Base Logic Controller](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Logic-Controller)
 
 Sensors
 
