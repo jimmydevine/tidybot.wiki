@@ -2,7 +2,7 @@ Robot Base Sensors details
 
 [LiDAR](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors-LiDAR)
 
-Cliff
+[Cliff](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors-Cliff)
 
 Bump
 
