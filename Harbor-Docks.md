@@ -4,3 +4,4 @@ Harbor Dock details
 
 [Disposal](https://github.com/jimmydevine/tidybot/wiki/Harbor-Docks-Disposal)
 
+[Heliport](https://github.com/jimmydevine/tidybot/wiki/Harbor-Docks-Heliport)
