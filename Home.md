@@ -6,4 +6,4 @@ The robot is meant to be an autonomous, modular system.  The robot base includes
 
 [Dock](https://github.com/jimmydevine/tidybot/wiki/Dock)
 
-The docking station is home base for the robot to charge, refit modules and empty spent cleaning supplies
+The docking station is home base for the robot to re-charge, refit modules and empty spent cleaning supplies
