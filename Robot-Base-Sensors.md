@@ -1,6 +1,6 @@
 Robot Base Sensors details
 
-LiDAR
+[LiDAR](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Sensors-LiDAR)
 
 Cliff
 
