@@ -6,6 +6,6 @@ Robot base details
 
 [Mobility](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Mobility)
 
-Battery
+[Battery](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Battery)
 
 Frame
