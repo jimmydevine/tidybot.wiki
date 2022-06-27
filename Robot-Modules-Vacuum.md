@@ -4,6 +4,6 @@
 
 [Rollers](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Rollers)
 
-Sweepers
+[Sweepers](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Sweepers)
 
 Dust Bin
