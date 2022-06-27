@@ -1,1 +1,0 @@
-Dock Charger Details
