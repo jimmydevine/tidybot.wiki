@@ -8,4 +8,4 @@ Robot base details
 
 [Battery](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Battery)
 
-Frame
+[Frame](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Frame)
