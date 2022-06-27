@@ -2,6 +2,6 @@
 
 [Rotors](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Aerial-Rotors)
 
-Sensors
+[Sensors](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Aerial-Sensors)
 
 
