@@ -2,7 +2,7 @@
 
 [Fan](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Details-Fan)
 
-Rollers
+[Rollers](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Rollers)
 
 Sweepers
 
