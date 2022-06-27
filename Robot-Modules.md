@@ -8,4 +8,4 @@ Robot modules details
 
 [Duster](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Duster)
 
-Squeegee
+[Squeegee](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Squeegee)
