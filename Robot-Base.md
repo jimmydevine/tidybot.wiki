@@ -1,4 +1,4 @@
-Robot base details
+The robot base is the base structure that all modules attach to.  In and of itself, it does not have any cleaning functionality
 
 [Logic Controller](https://github.com/jimmydevine/tidybot/wiki/Robot-Base-Logic-Controller)
 
