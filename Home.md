@@ -1,6 +1,6 @@
 Robot
 * Base
-* * Test
+  * Test
 * Bumper
 * Vacuum
 * Mop
