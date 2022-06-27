@@ -4,7 +4,7 @@ Robot modules details
 
 [Mop](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Mop)
 
-Aerial
+[Aerial](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Aerial)
 
 Duster
 
