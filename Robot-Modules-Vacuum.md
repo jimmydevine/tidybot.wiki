@@ -6,4 +6,4 @@
 
 [Sweepers](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Sweepers)
 
-Dust Bin
+[Dust Bin](https://github.com/jimmydevine/tidybot/wiki/Robot-Modules-Vacuum-Dust-Bin)
