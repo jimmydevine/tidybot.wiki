@@ -1,6 +1,6 @@
 Dock Details
 
-Frame
+[Frame](https://github.com/jimmydevine/tidybot/wiki/Dock-Frame)
 
 Charger
 
